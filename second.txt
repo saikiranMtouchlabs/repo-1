@@ -4,4 +4,4 @@ all are food in this
 
 all ok
 
-mirge config 1
+mirge config 2
